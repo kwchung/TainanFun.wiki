@@ -12,4 +12,4 @@ Welcome to the CKK wiki!
 * Weather Api: [OpenWeatherMap](https://openweathermap.org)
 2. [5 day / 3 hour forecast](http://openweathermap.org/forecast5)
 3. [16 day / daily forecast](http://openweathermap.org/forecast16)
-* Map: [Google Map](https://www.google.com/map)
+* Map: [Google Map](https://developers.google.com/maps/documentation/embed/guide?hl=zh-tw)
