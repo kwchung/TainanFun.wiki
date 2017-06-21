@@ -1,6 +1,6 @@
 Welcome to the CKK wiki!
 # Web Framwork
-[Vue](https://vuejs.org/)
+[Vue.js](https://vuejs.org/)
 ## Package
 * Router: [vue-router](https://router.vuejs.org/en/)
 * RWD Framework: [element-ui](http://element.eleme.io/#/en-US)
